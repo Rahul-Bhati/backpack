@@ -16,7 +16,7 @@
     "chokidar": "^3.5.3",
     "commander": "^10.0.0",
     "download-git-repo": "latest",
-    "esbuild": "^0.19.10",
+    "esbuild": "^0.28.1",
     "esbuild-plugin-resolve": "^1.0.3",
     "express": "^4.18.2",
     "fast-glob": "^3.2.12",
